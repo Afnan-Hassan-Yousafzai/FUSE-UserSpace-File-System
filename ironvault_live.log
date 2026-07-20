@@ -1,0 +1,84 @@
+[19:58:50] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[19:59:03] ACTION: CREATE | TARGET: /virus_1.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_1.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_2.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_2.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_3.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_3.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_4.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_4.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_5.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_5.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_6.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_6.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_7.txt    | STATUS: New file initialized
+[19:59:03] ACTION: WRITE  | TARGET: /virus_7.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[19:59:03] ACTION: CREATE | TARGET: /virus_8.txt    | STATUS: New file initialized
+RANSOMWARE BEHAVIOR DETECTED
+[19:59:03] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[19:59:28] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:00:09] ACTION: READ   | TARGET: /virus_4.txt    | STATUS: Decrypted & Extracted
+[20:01:31] ACTION: CREATE | TARGET: /afnan          | STATUS: New file initialized
+[20:01:31] ACTION: WRITE  | TARGET: /afnan          | STATUS: Compressed & Encrypted (7 bytes)
+[20:01:40] ACTION: CREATE | TARGET: /mohsin         | STATUS: New file initialized
+[20:01:40] ACTION: WRITE  | TARGET: /mohsin         | STATUS: Compressed & Encrypted (8 bytes)
+[20:01:48] ACTION: CREATE | TARGET: /hamzA          | STATUS: New file initialized
+[20:01:48] ACTION: WRITE  | TARGET: /hamzA          | STATUS: Compressed & Encrypted (11 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_1.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_1.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_2.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_2.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_3.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_3.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_4.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_4.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_5.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_5.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_6.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_6.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_7.txt    | STATUS: New file initialized
+[20:02:28] ACTION: WRITE  | TARGET: /virus_7.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:02:28] ACTION: CREATE | TARGET: /virus_8.txt    | STATUS: New file initialized
+RANSOMWARE BEHAVIOR DETECTED
+[20:02:29] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[20:02:39] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:02:50] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:07:07] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:07:08] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[20:07:14] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:09:27] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:09:28] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[20:09:42] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:10:14] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:10:15] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[20:12:48] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:13:04] ACTION: CREATE | TARGET: /virus_1.txt    | STATUS: New file initialized
+[20:13:04] ACTION: WRITE  | TARGET: /virus_1.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:04] ACTION: CREATE | TARGET: /virus_2.txt    | STATUS: New file initialized
+[20:13:04] ACTION: WRITE  | TARGET: /virus_2.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:04] ACTION: CREATE | TARGET: /virus_3.txt    | STATUS: New file initialized
+[20:13:04] ACTION: WRITE  | TARGET: /virus_3.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:04] ACTION: CREATE | TARGET: /virus_4.txt    | STATUS: New file initialized
+[20:13:04] ACTION: WRITE  | TARGET: /virus_4.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:04] ACTION: CREATE | TARGET: /virus_5.txt    | STATUS: New file initialized
+[20:13:04] ACTION: WRITE  | TARGET: /virus_5.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:04] ACTION: CREATE | TARGET: /virus_6.txt    | STATUS: New file initialized
+[20:13:05] ACTION: WRITE  | TARGET: /virus_6.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:05] ACTION: CREATE | TARGET: /virus_7.txt    | STATUS: New file initialized
+[20:13:05] ACTION: WRITE  | TARGET: /virus_7.txt    | STATUS: Compressed & Encrypted (6 bytes)
+[20:13:05] ACTION: CREATE | TARGET: /virus_8.txt    | STATUS: New file initialized
+RANSOMWARE BEHAVIOR DETECTED
+[20:13:05] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[20:13:13] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:13:57] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[20:18:45] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:18:45] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:18:48] ACTION: READ   | TARGET: /afnan.txt      | STATUS: Decrypted & Extracted
+[20:18:55] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:18:56] ACTION: READ   | TARGET: /afnan.txt      | STATUS: Decrypted & Extracted
+[20:18:56] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:18:56] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:19:00] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:19:00] ACTION: READ   | TARGET: /afnan.txt      | STATUS: Decrypted & Extracted
+[20:19:00] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted
+[20:19:00] ACTION: READ   | TARGET: /mohsin         | STATUS: Decrypted & Extracted

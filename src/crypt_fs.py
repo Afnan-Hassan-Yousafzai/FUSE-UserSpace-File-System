@@ -22,17 +22,52 @@ class CryptFS(fuse.Operations):
 
         # Auto-Lock (Inactivity Timer) Variables
         self.last_activity_time = time.time()
-        self.AUTO_LOCK_TIMEOUT = 10 # 600 seconds = 10 minutes
+        self.AUTO_LOCK_TIMEOUT = 600 # 600 seconds = 10 minutes
 
     # Live System Call Logger
     def _log(self, action, target, status):
         now = datetime.now().strftime("%H:%M:%S")
-        print(f"[{now}] ACTION: {action.ljust(6)} | TARGET: {target.ljust(15)} | STATUS: {status}", flush=True)
+        log_msg = f"[{now}] ACTION: {action.ljust(6)} | TARGET: {target.ljust(15)} | STATUS: {status}"
+        
+        # Terminal pe print (for background testing)
+        print(log_msg, flush=True)
+        
+        # Log file mein write (GUI ke liye)
+        log_file_path = os.path.join(os.getcwd(), "ironvault_live.log")
+        try:
+            with open(log_file_path, "a") as f:
+                f.write(log_msg + "\n")
+        except Exception:
+            pass # FUSE context mein exceptions ko chupana behtar hai
 
     def _full_path(self, partial):
         if partial.startswith("/"):
             partial = partial[1:]
         return os.path.join(self.root, partial)
+
+    def _trigger_ransomware_check(self):
+        """
+        Universal Ransomware Check:
+        Triggered on ANY modification (Create, Write, Delete).
+        """
+        current_time = time.time()
+        if current_time - self.window_start_time <= self.TIME_WINDOW:
+            self.write_count += 1
+            if self.write_count > self.MAX_WRITES:
+                if not self.is_locked:
+                    self.is_locked = True
+                    print("\n\033[91m[!!!] RANSOMWARE BEHAVIOR DETECTED: System locked to Read-Only mode!\033[0m\n", flush=True)
+                    log_file_path = os.path.join(os.getcwd(), "ironvault_live.log")
+                    try:
+                        with open(log_file_path, "a") as log_f:
+                            log_f.write("RANSOMWARE BEHAVIOR DETECTED\n")
+                    except Exception:
+                        pass
+                # FUSE will return Permission Denied to the OS
+                raise fuse.FuseOSError(errno.EACCES) 
+        else:
+            self.window_start_time = current_time
+            self.write_count = 1
 
     # Core Security Checks (Call this on every operation)
     def _check_security(self):
@@ -42,6 +77,7 @@ class CryptFS(fuse.Operations):
         if not self.is_locked and (current_time - self.last_activity_time > self.AUTO_LOCK_TIMEOUT):
             self.is_locked = True
             print("\n\033[93m[!] INACTIVITY TIMEOUT: System Auto-Locked after 10 minutes.\033[0m\n", flush=True)
+            self._log("SYSTEM", "Vault", "AUTO-LOCKED (Inactivity)")
 
         # 2. Block Action if Locked
         if self.is_locked:
@@ -82,11 +118,13 @@ class CryptFS(fuse.Operations):
             self.is_locked = False
             self.write_count = 0
             self.last_activity_time = time.time()
+            self._log("SYSTEM", "Vault", "UNLOCKED successfully")
             print("\n\033[92m[+] SYSTEM UNLOCKED: Drive is fully accessible.\033[0m\n", flush=True)
             return 9999 
 
         if path == "/CMD_LOCK":
             self.is_locked = True
+            self._log("SYSTEM", "Vault", "LOCKED securely")
             print("\n\033[93m[!] MANUAL LOCK: System secured by user.\033[0m\n", flush=True)
             return 9998
 
@@ -119,24 +157,15 @@ class CryptFS(fuse.Operations):
 
     def create(self, path, mode, fi=None):
         self._check_security()
+        self._trigger_ransomware_check()  # <-- Tripwire attached here
+        
         self._log("CREATE", path, "New file initialized")
         full_path = self._full_path(path)
         return os.open(full_path, os.O_WRONLY | os.O_CREAT, mode)
 
     def write(self, path, buf, offset, fh):
         self._check_security()
-
-        # Ransomware Check
-        current_time = time.time()
-        if current_time - self.window_start_time <= self.TIME_WINDOW:
-            self.write_count += 1
-            if self.write_count > self.MAX_WRITES:
-                self.is_locked = True
-                print("\n\033[91m[!!!] RANSOMWARE BEHAVIOR DETECTED: System locked to Read-Only mode!\033[0m\n", flush=True)
-                raise fuse.FuseOSError(errno.EACCES)
-        else:
-            self.window_start_time = current_time
-            self.write_count = 1
+        self._trigger_ransomware_check() # <-- Tripwire attached here
 
         # Write & Encrypt
         os.lseek(fh, 0, os.SEEK_SET)
@@ -168,6 +197,8 @@ class CryptFS(fuse.Operations):
 
     def unlink(self, path):
         self._check_security()
+        self._trigger_ransomware_check() # <-- Tripwire attached here
+        
         self._log("DELETE", path, "File removed safely")
         return os.unlink(self._full_path(path))
 
