@@ -1,0 +1,471 @@
+[02:26:55] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[02:27:52] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:27:52] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[02:28:54] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[02:29:09] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:29:09] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[02:35:13] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[02:35:25] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:35:25] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[02:35:25] ACTION: ALERT  | TARGET: System          | STATUS: RANSOMWARE THREAT DETECTED - LOCKDOWN
+[02:35:25] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[02:35:42] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:36:02] ACTION: CREATE | TARGET: /asd            | STATUS: New file initialized
+[02:36:02] ACTION: WRITE  | TARGET: /asd            | STATUS: Compressed & Encrypted (3 bytes)
+[02:36:07] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:36:18] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[02:36:18] ACTION: CREATE | TARGET: /Afnan          | STATUS: New file initialized
+[02:36:18] ACTION: WRITE  | TARGET: /Afnan          | STATUS: Compressed & Encrypted (3 bytes)
+[02:36:21] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:36:28] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:36:34] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:36:37] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[02:36:37] ACTION: CREATE | TARGET: /asd            | STATUS: New file initialized
+[02:36:37] ACTION: WRITE  | TARGET: /asd            | STATUS: Compressed & Encrypted (9 bytes)
+[02:36:42] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:36:54] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[02:36:59] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:37:05] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:37:09] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:37:13] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:37:16] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:37:32] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:37:36] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:37:41] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[02:37:50] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[02:37:50] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[02:37:50] ACTION: ALERT  | TARGET: System          | STATUS: RANSOMWARE THREAT DETECTED - LOCKDOWN
+[02:37:50] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[02:38:30] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:38:41] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:38:44] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:38:47] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[02:38:47] ACTION: CREATE | TARGET: /asd            | STATUS: New file initialized
+[02:38:47] ACTION: WRITE  | TARGET: /asd            | STATUS: Compressed & Encrypted (7 bytes)
+[02:38:52] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:38:52] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:38:52] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:38:52] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:38:54] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:38:54] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:38:54] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:38:59] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:38:59] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:38:59] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:39:05] ACTION: CREATE | TARGET: /.goutputstream-WV3HS3 | STATUS: New file initialized
+[02:39:05] ACTION: WRITE  | TARGET: /.goutputstream-WV3HS3 | STATUS: Compressed & Encrypted (10 bytes)
+[02:39:05] ACTION: READ   | TARGET: /.goutputstream-WV3HS3 | STATUS: Decrypted & Extracted
+[02:39:13] ACTION: CREATE | TARGET: /.goutputstream-PDLLS3 | STATUS: New file initialized
+[02:39:13] ACTION: WRITE  | TARGET: /.goutputstream-PDLLS3 | STATUS: Compressed & Encrypted (10 bytes)
+[02:39:13] ACTION: DELETE | TARGET: /.goutputstream-PDLLS3 | STATUS: File removed safely
+[02:39:26] ACTION: CREATE | TARGET: /.goutputstream-UC6ES3 | STATUS: New file initialized
+[02:39:26] ACTION: WRITE  | TARGET: /.goutputstream-UC6ES3 | STATUS: Compressed & Encrypted (10 bytes)
+[02:39:26] ACTION: DELETE | TARGET: /.goutputstream-UC6ES3 | STATUS: File removed safely
+[02:39:31] ACTION: CREATE | TARGET: /.goutputstream-S7D8R3 | STATUS: New file initialized
+[02:39:31] ACTION: DELETE | TARGET: /.goutputstream-S7D8R3 | STATUS: File removed safely
+[02:39:37] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:39:37] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:39:37] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:39:42] ACTION: CREATE | TARGET: /.goutputstream-BOKPS3 | STATUS: New file initialized
+[02:39:42] ACTION: WRITE  | TARGET: /.goutputstream-BOKPS3 | STATUS: Compressed & Encrypted (9 bytes)
+[02:39:42] ACTION: DELETE | TARGET: /.goutputstream-BOKPS3 | STATUS: File removed safely
+[02:39:48] ACTION: CREATE | TARGET: /.goutputstream-7R5MS3 | STATUS: New file initialized
+[02:39:48] ACTION: WRITE  | TARGET: /.goutputstream-7R5MS3 | STATUS: Compressed & Encrypted (9 bytes)
+[02:39:48] ACTION: DELETE | TARGET: /.goutputstream-7R5MS3 | STATUS: File removed safely
+[02:39:56] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:39:59] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[02:39:59] ACTION: CREATE | TARGET: /asd            | STATUS: New file initialized
+[02:39:59] ACTION: WRITE  | TARGET: /asd            | STATUS: Compressed & Encrypted (4 bytes)
+[02:39:59] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:39:59] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:40:07] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:40:07] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:40:07] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:50:36] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:50:46] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:50:53] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:50:53] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:50:53] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:50:53] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:50:54] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:50:54] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:50:54] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:50:54] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:50:54] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:50:54] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:51:01] ACTION: CREATE | TARGET: /.goutputstream-3E9QS3 | STATUS: New file initialized
+[02:51:01] ACTION: WRITE  | TARGET: /.goutputstream-3E9QS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:01] ACTION: READ   | TARGET: /.goutputstream-3E9QS3 | STATUS: Decrypted & Extracted
+[02:51:05] ACTION: CREATE | TARGET: /.goutputstream-CWGMS3 | STATUS: New file initialized
+[02:51:05] ACTION: WRITE  | TARGET: /.goutputstream-CWGMS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:05] ACTION: READ   | TARGET: /.goutputstream-CWGMS3 | STATUS: Decrypted & Extracted
+[02:51:06] ACTION: CREATE | TARGET: /.goutputstream-SCQGS3 | STATUS: New file initialized
+[02:51:06] ACTION: WRITE  | TARGET: /.goutputstream-SCQGS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:06] ACTION: READ   | TARGET: /.goutputstream-SCQGS3 | STATUS: Decrypted & Extracted
+[02:51:07] ACTION: CREATE | TARGET: /.goutputstream-DT5ES3 | STATUS: New file initialized
+[02:51:07] ACTION: WRITE  | TARGET: /.goutputstream-DT5ES3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:07] ACTION: DELETE | TARGET: /.goutputstream-DT5ES3 | STATUS: File removed safely
+[02:51:08] ACTION: CREATE | TARGET: /.goutputstream-HNCBS3 | STATUS: New file initialized
+[02:51:08] ACTION: WRITE  | TARGET: /.goutputstream-HNCBS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:08] ACTION: READ   | TARGET: /.goutputstream-HNCBS3 | STATUS: Decrypted & Extracted
+[02:51:14] ACTION: CREATE | TARGET: /.goutputstream-TPIMS3 | STATUS: New file initialized
+[02:51:14] ACTION: WRITE  | TARGET: /.goutputstream-TPIMS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:14] ACTION: DELETE | TARGET: /.goutputstream-TPIMS3 | STATUS: File removed safely
+[02:51:15] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:51:15] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:51:15] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:51:15] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:51:15] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:51:24] ACTION: CREATE | TARGET: /.goutputstream-WINMS3 | STATUS: New file initialized
+[02:51:24] ACTION: WRITE  | TARGET: /.goutputstream-WINMS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:24] ACTION: DELETE | TARGET: /.goutputstream-WINMS3 | STATUS: File removed safely
+[02:51:31] ACTION: CREATE | TARGET: /.goutputstream-VFFMS3 | STATUS: New file initialized
+[02:51:31] ACTION: WRITE  | TARGET: /.goutputstream-VFFMS3 | STATUS: Compressed & Encrypted (13 bytes)
+[02:51:31] ACTION: DELETE | TARGET: /.goutputstream-VFFMS3 | STATUS: File removed safely
+[02:51:40] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:51:51] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:52:28] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:52:28] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:52:29] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:52:29] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:52:29] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:52:39] ACTION: CREATE | TARGET: /.goutputstream-3EPCS3 | STATUS: New file initialized
+[02:52:39] ACTION: WRITE  | TARGET: /.goutputstream-3EPCS3 | STATUS: Compressed & Encrypted (9 bytes)
+[02:52:39] ACTION: DELETE | TARGET: /.goutputstream-3EPCS3 | STATUS: File removed safely
+[02:53:26] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:53:31] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:35] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:37] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[02:53:37] ACTION: CREATE | TARGET: /Afnan          | STATUS: New file initialized
+[02:53:37] ACTION: WRITE  | TARGET: /Afnan          | STATUS: Compressed & Encrypted (8 bytes)
+[02:53:46] ACTION: READ   | TARGET: /.goutputstream-CWGMS3 | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /.goutputstream-SCQGS3 | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /.goutputstream-3E9QS3 | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /.goutputstream-HNCBS3 | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:46] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:53:48] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:48] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:56] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:56] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:53:56] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:06] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[02:58:16] ACTION: READ   | TARGET: /.goutputstream-CWGMS3 | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /.goutputstream-SCQGS3 | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /.goutputstream-3E9QS3 | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /.goutputstream-HNCBS3 | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:16] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:58:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:32] ACTION: CREATE | TARGET: /.goutputstream-SKANS3 | STATUS: New file initialized
+[02:58:32] ACTION: WRITE  | TARGET: /.goutputstream-SKANS3 | STATUS: Compressed & Encrypted (6 bytes)
+[02:58:32] ACTION: RENAME | TARGET: /.goutputstream-SKANS3 -> /Afnan | STATUS: Editor saved file safely
+[02:58:32] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:32] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:32] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:32] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:39] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:58:47] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:58:50] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:58:56] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[02:58:56] ACTION: CREATE | TARGET: /asd            | STATUS: New file initialized
+[02:58:56] ACTION: WRITE  | TARGET: /asd            | STATUS: Compressed & Encrypted (2 bytes)
+[02:58:56] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:58:56] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:02] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:59:02] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:02] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:02] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:59:02] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:02] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[02:59:08] ACTION: CREATE | TARGET: /.goutputstream-RTKAS3 | STATUS: New file initialized
+[02:59:08] ACTION: WRITE  | TARGET: /.goutputstream-RTKAS3 | STATUS: Compressed & Encrypted (4 bytes)
+[02:59:08] ACTION: RENAME | TARGET: /.goutputstream-RTKAS3 -> /asd | STATUS: Editor saved file safely
+[02:59:08] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:08] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:08] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:08] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:14] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[02:59:33] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[02:59:37] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:00:30] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:00:36] ACTION: READ   | TARGET: /.goutputstream-3E9QS3 | STATUS: Decrypted & Extracted
+[03:00:36] ACTION: READ   | TARGET: /.goutputstream-CWGMS3 | STATUS: Decrypted & Extracted
+[03:00:36] ACTION: READ   | TARGET: /.goutputstream-HNCBS3 | STATUS: Decrypted & Extracted
+[03:00:36] ACTION: READ   | TARGET: /.goutputstream-SCQGS3 | STATUS: Decrypted & Extracted
+[03:00:36] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:00:36] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: READ   | TARGET: /.goutputstream-3E9QS3 | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: READ   | TARGET: /.goutputstream-CWGMS3 | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: READ   | TARGET: /.goutputstream-HNCBS3 | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: READ   | TARGET: /.goutputstream-SCQGS3 | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:00:37] ACTION: DELETE | TARGET: /.goutputstream-3E9QS3 | STATUS: File removed safely
+[03:00:37] ACTION: DELETE | TARGET: /.goutputstream-CWGMS3 | STATUS: File removed safely
+[03:00:37] ACTION: DELETE | TARGET: /.goutputstream-HNCBS3 | STATUS: File removed safely
+[03:00:38] ACTION: DELETE | TARGET: /.goutputstream-SCQGS3 | STATUS: File removed safely
+[03:00:38] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[03:00:38] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[03:01:40] ACTION: CREATE | TARGET: /afnan,txt      | STATUS: New file initialized
+[03:01:46] ACTION: WRITE  | TARGET: /afnan,txt      | STATUS: Compressed & Encrypted (6 bytes)
+[03:01:47] ACTION: READ   | TARGET: /afnan,txt      | STATUS: Decrypted & Extracted
+[03:01:47] ACTION: READ   | TARGET: /afnan,txt      | STATUS: Decrypted & Extracted
+[03:01:50] ACTION: READ   | TARGET: /afnan,txt      | STATUS: Decrypted & Extracted
+[03:01:50] ACTION: READ   | TARGET: /afnan,txt      | STATUS: Decrypted & Extracted
+[03:01:50] ACTION: READ   | TARGET: /afnan,txt      | STATUS: Decrypted & Extracted
+[03:01:58] ACTION: READ   | TARGET: /afnan,txt      | STATUS: Decrypted & Extracted
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[03:06:30] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:06:30] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[03:06:30] ACTION: ALERT  | TARGET: System          | STATUS: RANSOMWARE THREAT DETECTED - LOCKDOWN
+[03:06:30] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[03:06:36] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:07:14] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[03:16:07] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[03:16:16] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:16:16] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[03:16:16] ACTION: ALERT  | TARGET: System          | STATUS: RANSOMWARE THREAT DETECTED - LOCKDOWN
+[03:16:16] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[03:16:22] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:16:33] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:16:33] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:33] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:16:33] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:35] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:35] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:35] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:39] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:39] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:16:39] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:16:39] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:39] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:16:39] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:16:49] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:16:56] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:17:15] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:17:19] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:17:30] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:17:43] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:17:47] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:17:50] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:17:50] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:17:52] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:17:52] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:17:52] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[03:17:52] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[03:18:05] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:20:08] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:20:12] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:20:12] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:20:14] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:20:14] ACTION: READ   | TARGET: /asd            | STATUS: Decrypted & Extracted
+[03:20:14] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[03:20:14] ACTION: DELETE | TARGET: /asd            | STATUS: File removed safely
+[03:20:25] ACTION: CREATE | TARGET: /Afnan          | STATUS: New file initialized
+[03:20:25] ACTION: WRITE  | TARGET: /Afnan          | STATUS: Compressed & Encrypted (3 bytes)
+[03:20:27] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:20:56] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[03:21:05] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:21:15] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:21:48] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:21:58] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:22:09] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:32:35] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:32:56] ACTION: CREATE | TARGET: /Afnan          | STATUS: New file initialized
+[03:32:56] ACTION: WRITE  | TARGET: /Afnan          | STATUS: Compressed & Encrypted (3 bytes)
+[03:32:59] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:05] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:05] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:06] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:06] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:06] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:17] ACTION: CREATE | TARGET: /.goutputstream-KIVDS3 | STATUS: New file initialized
+[03:33:17] ACTION: WRITE  | TARGET: /.goutputstream-KIVDS3 | STATUS: Compressed & Encrypted (3 bytes)
+[03:33:17] ACTION: RENAME | TARGET: /.goutputstream-KIVDS3 -> /Afnan | STATUS: Editor saved file safely
+[03:33:17] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:17] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:17] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:17] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:33:51] ACTION: SYSTEM | TARGET: Vault           | STATUS: Key Rotation Completed successfully
+[03:34:31] ACTION: SYSTEM | TARGET: Vault           | STATUS: Key Rotation Completed successfully
+[03:36:18] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:36:22] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:36:31] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:36:37] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[03:36:37] ACTION: CREATE | TARGET: /Afnan          | STATUS: New file initialized
+[03:36:37] ACTION: WRITE  | TARGET: /Afnan          | STATUS: Compressed & Encrypted (5 bytes)
+[03:36:40] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[03:36:44] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:36:56] ACTION: SYSTEM | TARGET: Vault           | STATUS: Key Rotation Completed successfully
+[03:37:11] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:37:19] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_1.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_1.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_2.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_2.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_3.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_3.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_4.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_4.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_5.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_5.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_6.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_6.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_7.txt | STATUS: New file initialized
+[03:37:55] ACTION: WRITE  | TARGET: /ransom_test_7.txt | STATUS: Compressed & Encrypted (7 bytes)
+[03:37:55] ACTION: CREATE | TARGET: /ransom_test_8.txt | STATUS: New file initialized
+[03:37:55] ACTION: ALERT  | TARGET: System          | STATUS: RANSOMWARE THREAT DETECTED - LOCKDOWN
+[03:37:56] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[03:38:02] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[03:38:16] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[09:55:21] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[09:56:29] ACTION: CREATE | TARGET: /hamza          | STATUS: New file initialized
+[09:56:29] ACTION: WRITE  | TARGET: /hamza          | STATUS: Compressed & Encrypted (8 bytes)
+[09:56:38] ACTION: CREATE | TARGET: /jfdsni         | STATUS: New file initialized
+[09:56:38] ACTION: WRITE  | TARGET: /jfdsni         | STATUS: Compressed & Encrypted (10 bytes)
+[09:56:48] ACTION: CREATE | TARGET: /esfdq          | STATUS: New file initialized
+[09:56:48] ACTION: WRITE  | TARGET: /esfdq          | STATUS: Compressed & Encrypted (6 bytes)
+[09:56:57] ACTION: CREATE | TARGET: /jkdiq          | STATUS: New file initialized
+[09:56:57] ACTION: WRITE  | TARGET: /jkdiq          | STATUS: Compressed & Encrypted (7 bytes)
+[09:57:04] ACTION: CREATE | TARGET: /kjfnknv        | STATUS: New file initialized
+[09:58:43] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[09:59:15] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[09:59:28] ACTION: READ   | TARGET: /esfdq          | STATUS: Decrypted & Extracted
+[09:59:30] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[09:59:31] ACTION: READ   | TARGET: /jkdiq          | STATUS: Decrypted & Extracted
+[10:00:05] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[10:00:12] ACTION: READ   | TARGET: /jfdsni         | STATUS: Decrypted & Extracted
+[10:00:18] ACTION: DELETE | TARGET: /jfdsni         | STATUS: File removed safely
+[10:00:18] ACTION: CREATE | TARGET: /jfdsni         | STATUS: New file initialized
+[10:00:18] ACTION: WRITE  | TARGET: /jfdsni         | STATUS: Compressed & Encrypted (10 bytes)
+[10:00:20] ACTION: READ   | TARGET: /jfdsni         | STATUS: Decrypted & Extracted
+[10:00:47] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[10:01:05] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[10:01:11] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[10:08:56] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[10:09:14] ACTION: DELETE | TARGET: /hamza          | STATUS: File removed safely
+[10:09:14] ACTION: CREATE | TARGET: /hamza          | STATUS: New file initialized
+[10:09:14] ACTION: WRITE  | TARGET: /hamza          | STATUS: Compressed & Encrypted (5 bytes)
+[10:09:23] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[10:23:10] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[10:23:30] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[10:23:35] ACTION: DELETE | TARGET: /hamza          | STATUS: File removed safely
+[10:23:35] ACTION: CREATE | TARGET: /hamza          | STATUS: New file initialized
+[10:23:35] ACTION: WRITE  | TARGET: /hamza          | STATUS: Compressed & Encrypted (9 bytes)
+[10:23:51] ACTION: DELETE | TARGET: /Afnan          | STATUS: File removed safely
+[10:23:51] ACTION: CREATE | TARGET: /Afnan          | STATUS: New file initialized
+[10:23:51] ACTION: WRITE  | TARGET: /Afnan          | STATUS: Compressed & Encrypted (12 bytes)
+[10:24:11] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[10:24:39] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[10:24:58] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:26:54] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[11:30:17] ACTION: SYSTEM | TARGET: Vault           | STATUS: LOCKED securely
+[11:30:33] ACTION: SYSTEM | TARGET: Vault           | STATUS: UNLOCKED successfully
+[11:31:43] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:02] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /jkdiq          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /esfdq          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /jfdsni         | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /esfdq          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /hamza          | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /jfdsni         | STATUS: Decrypted & Extracted
+[11:32:11] ACTION: READ   | TARGET: /jkdiq          | STATUS: Decrypted & Extracted
+[11:32:13] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:13] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:13] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:13] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:18] ACTION: CREATE | TARGET: /.goutputstream-CLHTS3 | STATUS: New file initialized
+[11:32:18] ACTION: WRITE  | TARGET: /.goutputstream-CLHTS3 | STATUS: Compressed & Encrypted (19 bytes)
+[11:32:18] ACTION: RENAME | TARGET: /.goutputstream-CLHTS3 -> /Afnan | STATUS: Editor saved file safely
+[11:32:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:18] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted
+[11:32:31] ACTION: READ   | TARGET: /Afnan          | STATUS: Decrypted & Extracted

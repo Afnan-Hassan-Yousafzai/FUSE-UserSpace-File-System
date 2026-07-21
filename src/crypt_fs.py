@@ -33,7 +33,7 @@ class CryptFS(fuse.Operations):
         print(log_msg, flush=True)
         
         # Log file mein write (GUI ke liye)
-        log_file_path = os.path.join(os.getcwd(), "ironvault_live.log")
+        log_file_path = os.path.join(os.getcwd(), "pulse_live.log")
         try:
             with open(log_file_path, "a") as f:
                 f.write(log_msg + "\n")

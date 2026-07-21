@@ -1,40 +1,42 @@
 import os
-import zlib
-from cryptography.fernet import Fernet
+import json
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+# Config file se password hash uthane ke liye path
+APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG_FILE = os.path.join(APP_DIR, "pulse_config.json")
 
 class CryptoManager:
-    def __init__(self, key_path="keys/master.key"):
-        self.key_path = key_path
-        self.fernet = None
-        self._initialize_key()
+    def __init__(self):
+        self.key = self._derive_key_from_password()
+        self.aesgcm = AESGCM(self.key)
 
-    def _initialize_key(self):
-        os.makedirs(os.path.dirname(self.key_path), exist_ok=True)
-        if os.path.exists(self.key_path):
-            with open(self.key_path, "rb") as key_file:
-                self.fernet = Fernet(key_file.read())
-                print("[+] Security Engine: Master Key Loaded.")
-        else:
-            key = Fernet.generate_key()
-            with open(self.key_path, "wb") as key_file:
-                key_file.write(key)
-            self.fernet = Fernet(key)
-            print("[+] Security Engine: New Master Key Generated.")
-
-    def encrypt_data(self, data: bytes) -> bytes:
-        if not data:
-            return b""
-        # Pura data pehle COMPRESS (zip) hoga, phir ENCRYPT hoga
-        compressed_data = zlib.compress(data)
-        return self.fernet.encrypt(compressed_data)
-
-    def decrypt_data(self, data: bytes) -> bytes:
-        if not data:
-            return b""
+    def _derive_key_from_password(self):
+        """
+        No plain-text key files! We use the SHA-256 hash of the user's 
+        Master Password from the config file and convert it into a 32-byte AES Key.
+        """
         try:
-            # Pura data pehle DECRYPT hoga, phir un-zip (DECOMPRESS) hoga
-            decrypted_data = self.fernet.decrypt(data)
-            return zlib.decompress(decrypted_data)
-        except Exception as e:
-            print(f"[!] Security Engine Error: {e}")
-            return data
+            with open(CONFIG_FILE, 'r') as f:
+                data = json.load(f)
+                # SHA-256 is 64 hex characters. We take the first 32 bytes (64 hex chars)
+                password_hash = data["pass"]
+                return bytes.fromhex(password_hash)[:32]
+        except Exception:
+            # Safe fallback (All Zeroes) if config is missing during boot
+            return b'\x00' * 32
+
+    def encrypt_data(self, plaintext):
+        nonce = os.urandom(12)
+        ciphertext = self.aesgcm.encrypt(nonce, plaintext, None)
+        return nonce + ciphertext
+
+    def decrypt_data(self, encrypted_data):
+        if not encrypted_data or len(encrypted_data) < 12: 
+            return b""
+        nonce = encrypted_data[:12]
+        ciphertext = encrypted_data[12:]
+        try:
+            return self.aesgcm.decrypt(nonce, ciphertext, None)
+        except Exception:
+            return b"ERROR: Decryption Failed. Data Corrupted or Wrong Key!"
